@@ -1,0 +1,48 @@
+{
+  "name": "userext",
+  "version": "0.1.0",
+  "description": "Build Chrome, Firefox, and Safari Web Extensions from standard userscript .user.js files.",
+  "license": "Unlicense",
+  "type": "module",
+  "bin": {
+    "userext": "./bin/userext.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "SKILL.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node ./bin/userext.js build",
+    "test": "node ./test/run-tests.js",
+    "doctor": "node ./bin/userext.js doctor"
+  },
+  "keywords": [
+    "userscript",
+    "user.js",
+    "webextension",
+    "chrome-extension",
+    "firefox-addon",
+    "safari-extension",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/calganaygun/userext.git"
+  },
+  "bugs": {
+    "url": "https://github.com/calganaygun/userext/issues"
+  },
+  "homepage": "https://github.com/calganaygun/userext#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
